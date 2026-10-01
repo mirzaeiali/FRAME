@@ -1,0 +1,26 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Open Sans';
+}
+
+:root{
+    --white: color: #fff;
+    --blue: color: #1a57a7;
+    --blue-dark: color: #103463;
+    --blue-light: color: #d6e6f2;
+    --black: color: black;
+    --black-light: color: rgb(31, 29, 29);
+    --gray: color: gray;
+    --transition-speed: 0.3s
+}
+
+.container{
+    width: 75%;
+    margin: 0% auto;
+}
