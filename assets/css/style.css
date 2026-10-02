@@ -85,3 +85,39 @@ header{
     background-color: var(--white-light);
 }
 /* end header */
+
+/* start nav */
+nav{
+    margin-top: 50px;
+    position: absolute;
+    width: 100%;
+}
+
+.nav-items{
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-items>a{
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 23px;
+    transition-duration: var(--transition-speed);
+}
+
+.nav-items>a:hover{
+    color: var(--gray);
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: var(--white);
+    margin-right: 10px;
+    transition-duration: var(--transition-speed);
+}
+
+.nav-links a:hover{
+    color: var(--gray);
+}
+/* end nav */
