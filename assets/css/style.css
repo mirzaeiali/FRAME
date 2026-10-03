@@ -124,17 +124,17 @@ nav {
 /* end nav */
 
 /* start services*/
-.services{
+.services {
     padding: 100px 0;
 }
 
-.services-items{
+.services-items {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     column-gap: 20px;
 }
 
-.services-item span{
+.services-item span {
     display: block;
     font-weight: 600;
     font-size: 25px;
@@ -142,32 +142,119 @@ nav {
     margin: 25px 0;
 }
 
-.services-item p{
+.services-item p {
     line-height: 1.5;
     width: 80%;
     color: var(--gray);
     margin-bottom: 25px;
 }
 
-.services-item a{
+.services-item a {
     font-size: 18px;
     text-decoration: none;
     color: var(--blue);
     transition-duration: var(--transition-speed);
 }
 
-.services-item a:hover .services-item-ic-chev{
+.services-item a:hover .services-item-ic-chev {
     margin-left: 10px;
 }
 
-.services-item-ic{
+.services-item-ic {
     width: 80px;
     color: var(--blue);
 }
 
-.services-item-ic-chev{
+.services-item-ic-chev {
     width: 15px;
     height: 15px;
     color: var(--blue);
 }
-/* en dservices */
+/* end dservices */
+
+/* start feature */
+.feature {
+    background-color: var(--blue-light);
+    padding: 200px 0;
+}
+
+.sec-top {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.sec-top .sec-top-title {
+    font-size: 40px;
+    font-weight: 700;
+    display: block;
+}
+
+.sec-top .sec-top-line {
+    display: block;
+    background-color: var(--blue);
+    height: 3px;
+    width: 75px;
+    margin: 35px 0;
+}
+
+.sec-top p {
+    width: 65%;
+    color: var(--gray);
+}
+
+.feature-items {
+    padding: 45px 70px;
+    
+}
+
+.feature-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0;
+}
+
+.feature-item-img {
+    width: 60%;
+    margin: 0% auto;
+}
+
+.feature-item-img img {
+    width: 85%;
+    display: inline;
+}
+
+.feature-item-info {
+    width: 40%;
+}
+
+.feature-item-info h4 {
+    color: var(--blue);
+    font-size: 35px;
+    font-weight: 700;
+    width: 70%;
+}
+
+.feature-item-info-text {
+    line-height: 1;
+    width: 55%;
+    color: var(--gray);
+    margin: 30px 0;
+}
+
+.feature-item-info-check{
+    color: var(--gray);
+    display: flex;
+    align-items: baseline;
+    margin-top: 10px;
+}
+
+.feature-item-info-check-ic{
+    width: 25px;
+    height: 25px;
+    color: var(--blue);
+    margin-right: 5px;
+}
+/* end features */
