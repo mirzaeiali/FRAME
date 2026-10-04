@@ -190,6 +190,7 @@ nav {
     font-size: 40px;
     font-weight: 700;
     display: block;
+    width: 55%;
 }
 
 .sec-top .sec-top-line {
@@ -258,3 +259,71 @@ nav {
     margin-right: 5px;
 }
 /* end features */
+
+/* start plan */
+.plan{
+    padding: 80px 0%;
+}
+
+.plan-items{
+    width: 75%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    column-gap: 20px;
+}
+
+.plan-item{
+    text-align: center;
+    padding: 30px 15px;
+    border: 1px solid var(--gray);
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.plan-item-title{
+    font-size: 20px;
+}
+
+.plan-item-price{
+    color: var(--blue);
+    font-size: 50px;
+    margin: 35px 0;
+    font-weight: 300;
+}
+
+.plan-item-info{
+    color: var(--gray);
+    width: 80%;
+    margin-bottom: 30px;
+}
+
+.plan-item-link{
+    background-color: var(--black);
+    padding: 15px 45px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: var(--white);
+    margin: 35px 0;
+    transition-duration: var(--transition-speed);
+}
+
+.plan-item-link:hover{
+    background-color: var(--black-light);
+}
+
+.plan-item-super {
+    box-shadow: 0 20px 45px -10px rgba(0, 0, 0, .15);
+}
+
+.plan-item-super .plan-item-link{
+    background-color: var(--blue);
+    transition-duration: var(--transition-speed);
+}
+
+.plan-item-super .plan-item-link:hover{
+    background-color: var(--blue-dark);
+}
+/* end plan */
