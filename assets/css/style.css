@@ -327,3 +327,60 @@ nav {
     background-color: var(--blue-dark);
 }
 /* end plan */
+
+/* start comment */
+.comment{
+    background-color: var(--blue-light);
+    padding: 100px 0;
+}
+
+.comment-items{
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 30px;
+}
+
+.comment-item{
+    background-color: var(--white);
+    padding: 20px 20px;
+    border-radius: 5px;
+}
+
+.comment-item img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.comment-item-ic{
+    display: block;
+    margin: 20px 0;
+}
+
+.comment-item-ic svg{
+    width: 20px;
+    height: 20px;
+}
+
+.comment-item-ic-active{
+    color: yellow;
+}
+
+.comment-item-ic-none{
+    color: var(--gray);
+}
+
+.comment-item p{
+    line-height: 1.8;
+    width: 80%;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.comment-item-name{
+    color: var(--gray);
+    font-size: 15px;
+}
+/* end comment */
