@@ -208,7 +208,6 @@ nav {
 
 .feature-items {
     padding: 45px 70px;
-    
 }
 
 .feature-item {
@@ -245,14 +244,14 @@ nav {
     margin: 30px 0;
 }
 
-.feature-item-info-check{
+.feature-item-info-check {
     color: var(--gray);
     display: flex;
     align-items: baseline;
     margin-top: 10px;
 }
 
-.feature-item-info-check-ic{
+.feature-item-info-check-ic {
     width: 25px;
     height: 25px;
     color: var(--blue);
@@ -261,11 +260,11 @@ nav {
 /* end features */
 
 /* start plan */
-.plan{
+.plan {
     padding: 80px 0%;
 }
 
-.plan-items{
+.plan-items {
     width: 75%;
     margin: 50px auto;
     display: grid;
@@ -274,7 +273,7 @@ nav {
     column-gap: 20px;
 }
 
-.plan-item{
+.plan-item {
     text-align: center;
     padding: 30px 15px;
     border: 1px solid var(--gray);
@@ -283,24 +282,24 @@ nav {
     flex-direction: column;
 }
 
-.plan-item-title{
+.plan-item-title {
     font-size: 20px;
 }
 
-.plan-item-price{
+.plan-item-price {
     color: var(--blue);
     font-size: 50px;
     margin: 35px 0;
     font-weight: 300;
 }
 
-.plan-item-info{
+.plan-item-info {
     color: var(--gray);
     width: 80%;
     margin-bottom: 30px;
 }
 
-.plan-item-link{
+.plan-item-link {
     background-color: var(--black);
     padding: 15px 45px;
     text-decoration: none;
@@ -310,31 +309,31 @@ nav {
     transition-duration: var(--transition-speed);
 }
 
-.plan-item-link:hover{
+.plan-item-link:hover {
     background-color: var(--black-light);
 }
 
 .plan-item-super {
-    box-shadow: 0 20px 45px -10px rgba(0, 0, 0, .15);
+    box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.15);
 }
 
-.plan-item-super .plan-item-link{
+.plan-item-super .plan-item-link {
     background-color: var(--blue);
     transition-duration: var(--transition-speed);
 }
 
-.plan-item-super .plan-item-link:hover{
+.plan-item-super .plan-item-link:hover {
     background-color: var(--blue-dark);
 }
 /* end plan */
 
 /* start comment */
-.comment{
+.comment {
     background-color: var(--blue-light);
     padding: 100px 0;
 }
 
-.comment-items{
+.comment-items {
     margin-top: 60px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -342,55 +341,55 @@ nav {
     row-gap: 30px;
 }
 
-.comment-item{
+.comment-item {
     background-color: var(--white);
     padding: 20px 20px;
     border-radius: 5px;
 }
 
-.comment-item img{
+.comment-item img {
     width: 80px;
     height: 80px;
     border-radius: 50%;
 }
 
-.comment-item-ic{
+.comment-item-ic {
     display: block;
     margin: 20px 0;
 }
 
-.comment-item-ic svg{
+.comment-item-ic svg {
     width: 20px;
     height: 20px;
 }
 
-.comment-item-ic-active{
+.comment-item-ic-active {
     color: yellow;
 }
 
-.comment-item-ic-none{
+.comment-item-ic-none {
     color: var(--gray);
 }
 
-.comment-item p{
+.comment-item p {
     line-height: 1.8;
     width: 80%;
     font-size: 18px;
     margin-bottom: 30px;
 }
 
-.comment-item-name{
+.comment-item-name {
     color: var(--gray);
     font-size: 15px;
 }
 /* end comment */
 
 /* start today */
-.today{
+.today {
     padding: 60px 0;
 }
 
-.sec-top-link{
+.sec-top-link {
     text-decoration: none;
     color: var(--white);
     padding: 15px 45px;
@@ -400,22 +399,22 @@ nav {
     transition-duration: var(--transition-speed);
 }
 
-.sec-top-link:hover{
+.sec-top-link:hover {
     background-color: var(--blue-dark);
 }
 
-.today-img{
+.today-img {
     margin: 80px 0;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.today-img img{
+.today-img img {
     width: 90%;
 }
 
-.today-items{
+.today-items {
     padding: 5px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -424,15 +423,15 @@ nav {
     justify-content: center;
 }
 
-.today-item{
+.today-item {
     padding: 5px;
 }
 
-.today-item-title{
+.today-item-title {
     font-size: 18px;
 }
 
-.today-item-text{
+.today-item-text {
     margin-top: 30px;
     color: var(--gray);
     width: 85%;
@@ -440,3 +439,41 @@ nav {
     font-weight: 600;
 }
 /* end today */
+
+/* strat join */
+.join {
+    padding: 50px 0;
+    background-color: #1a57a7;
+}
+
+.join-item {
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.join-item span {
+    color: var(--white);
+    font-size: 40px;
+    font-weight: 300;
+}
+
+.join-item p {
+    color: var(--white-light);
+    width: 50%;
+    margin: 30px 0;
+}
+
+.join-item a {
+    padding: 15px 45px;
+    color: var(--white);
+    background-color: var(--black);
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.join-item a:hover{
+    background-color: var(--black-light);
+}
+/* end join */
