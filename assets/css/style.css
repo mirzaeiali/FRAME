@@ -477,3 +477,72 @@ nav {
     background-color: var(--black-light);
 }
 /* end join */
+
+/* start contact */
+.contact{
+    background-color: var(--blue-light);
+    padding: 60px 0;
+}
+
+.contact-items{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 40px;
+}
+
+.contact-item-left{
+    background-color: var(--white);
+    padding: 40px 30px;
+    width: 70%;
+}
+
+.contact-item-left form span{
+    display: block;
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.contact-item-left .input1{
+    display: block;
+    width: 100%;
+    padding: 8px 8px;
+    margin: 12.5px 0;
+}
+
+.contact-item-left textarea{
+    display: block;
+    width: 100%;
+    padding: 8px 8px;
+    margin: 12.5px 0;
+}
+
+.contact-form-sub{
+    display: block;
+    padding: 10px 35px;
+    color: var(--white);
+    background-color: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 3px;
+    margin-top: 40px;
+    transition-duration: var(--transition-speed);
+}
+
+.contact-item-right{
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    justify-content: space-around;
+}
+
+.contact-info-title{
+    display: block;
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+.contact-info-text{
+    display: block;
+    color: var(--gray);
+}
+/* end contact */
