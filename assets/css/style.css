@@ -2,11 +2,14 @@
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
+}
+
+html{
     scroll-behavior: smooth;
 }
 
 body {
-    font-family: "Open Sans";
+    font-family: "Open Sans", sans-serif;
 }
 
 :root {
@@ -24,6 +27,7 @@ body {
 .container {
     width: 75%;
     margin: 0% auto;
+    height: inherit;
 }
 
 /* start nav */
@@ -150,7 +154,7 @@ header {
     column-gap: 20px;
 }
 
-.services-item span {
+.services-item-title {
     display: block;
     font-weight: 600;
     font-size: 25px;
@@ -693,7 +697,7 @@ header {
     column-gap: 5px;
 }
 
-.services-item span {
+.services-item-title {
     display: block;
     font-weight: 600;
     font-size: 16px;
@@ -1474,7 +1478,7 @@ header {
     column-gap: 5px;
 }
 
-.services-item span {
+.services-item-title {
     display: block;
     font-weight: 600;
     font-size: 14px;
